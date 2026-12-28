@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <link rel="icon" href="data:,">
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Weather App</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main class="card">
+    <h1>Weather App</h1>
+
+    <div class="search-row">
+      <input type="text" id="cityInput" placeholder="Enter city (e.g. Karachi, London)">
+      <button id="searchBtn" type="button">Search</button>
+    </div>
+
+    <div class="quick-row">
+      <button type="button" class="chip" data-city="Karachi">Karachi</button>
+      <button type="button" class="chip" data-city="Tokyo">Tokyo</button>
+      <button type="button" class="chip" data-city="New York">New York</button>
+    </div>
+
+    <p id="status" class="status" aria-live="polite"></p>
+
+    <section id="result" class="result hidden">
+      <h2 id="locationName"></h2>
+      <p id="temp" class="temp"></p>
+      <p id="condition" class="condition"></p>
+      <p id="wind" class="meta"></p>
+    </section>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
